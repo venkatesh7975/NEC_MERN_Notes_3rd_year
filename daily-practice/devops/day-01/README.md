@@ -14,8 +14,8 @@ Create three commits in scratch repo; explain stage and worktree.
 
 ## Coding exercises
 
-1. Implement create three commits in scratch repo using a minimal fixture.
-2. Add explain stage and worktree.
+1. Create three commits in a scratch repo using a minimal fixture.
+2. Explain the stage and worktree.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
