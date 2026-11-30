@@ -52,8 +52,8 @@ Make assumptions explicit. Keep fixtures small and fictional. Separate input val
 ## Practice
 
 1. Reproduce the worked example and its expected output.
-2. Implement create three commits in scratch repo.
-3. Add create branch.
+2. Create three commits in a scratch repo.
+3. Create a branch.
 4. Describe and test the acceptance example: .env ignored; .env.example tracked.
 
 ## Interview preparation
