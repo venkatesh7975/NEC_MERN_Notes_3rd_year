@@ -14,7 +14,7 @@ Build a small HTML diagram for enrollment; label validation, storage and renderi
 
 ## Coding exercises
 
-1. Implement build a small html diagram for enrollment using a minimal fixture.
+1. Build a small HTML diagram for enrollment using a minimal fixture.
 2. Add label validation, storage and rendering responsibilities.
 3. Implement an explicit guard or fallback for missing input/content.
 
