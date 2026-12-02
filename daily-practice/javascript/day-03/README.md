@@ -14,7 +14,7 @@ Compare same-day intervals; treat touching endpoints as non-overlapping.
 
 ## Coding exercises
 
-1. Implement compare same-day intervals using a minimal fixture.
+1. Compare same-day intervals using a minimal fixture.
 2. Add treat touching endpoints as non-overlapping.
 3. Implement an explicit guard or fallback for missing input/content.
 
