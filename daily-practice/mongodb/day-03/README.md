@@ -14,8 +14,8 @@ Compare explain output before and after index; record observed evidence.
 
 ## Coding exercises
 
-1. Implement compare explain output before and after index using a minimal fixture.
-2. Add record observed evidence.
+1. Compare explain output before and after an index using a minimal fixture.
+2. Record the observed evidence.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
