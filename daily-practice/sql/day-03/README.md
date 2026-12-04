@@ -14,8 +14,8 @@ Bind values with a Node SQL driver; allowlist sort identifiers.
 
 ## Coding exercises
 
-1. Implement bind values with a node sql driver using a minimal fixture.
-2. Add allowlist sort identifiers.
+1. Bind values with a Node SQL driver using a minimal fixture.
+2. Allowlist sort identifiers.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
