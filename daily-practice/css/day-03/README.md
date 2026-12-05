@@ -14,8 +14,8 @@ Build sidebar, header and content areas; collapse navigation into normal flow on
 
 ## Coding exercises
 
-1. Implement build sidebar, header and content areas using a minimal fixture.
-2. Add collapse navigation into normal flow on narrow screens.
+1. Build sidebar, header and content areas using a minimal fixture.
+2. Collapse navigation into normal flow on narrow screens.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
