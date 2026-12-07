@@ -14,8 +14,8 @@ Build a five-day timetable with caption, headers and scope attributes; represent
 
 ## Coding exercises
 
-1. Implement build a five-day timetable with caption, headers and scope attributes using a minimal fixture.
-2. Add represent one free slot explicitly.
+1. Build a five-day timetable with caption, headers and scope attributes using a minimal fixture.
+2. Represent one free slot explicitly.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
