@@ -14,8 +14,8 @@ Create controlled conflict; resolve both intended changes.
 
 ## Coding exercises
 
-1. Implement create controlled conflict using a minimal fixture.
-2. Add resolve both intended changes.
+1. Create a controlled conflict using a minimal fixture.
+2. Resolve both intended changes.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
