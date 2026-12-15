@@ -14,7 +14,7 @@ Allow title and hours updates only; preserve omitted fields.
 
 ## Coding exercises
 
-1. Implement allow title and hours updates only using a minimal fixture.
+1. Allow title and hours updates only using a minimal fixture.
 2. Add preserve omitted fields.
 3. Implement an explicit guard or fallback for missing input/content.
 
