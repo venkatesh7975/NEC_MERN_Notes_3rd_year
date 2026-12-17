@@ -14,8 +14,8 @@ Create edit remove and filter tasks; preserve IDs and status on edits.
 
 ## Coding exercises
 
-1. Implement create edit remove and filter tasks using a minimal fixture.
-2. Add preserve IDs and status on edits.
+1. Create, edit, remove, and filter tasks using a minimal fixture.
+2. Preserve IDs and status on edits.
 3. Implement an explicit guard or fallback for missing input/content.
 
 ## Expected output
