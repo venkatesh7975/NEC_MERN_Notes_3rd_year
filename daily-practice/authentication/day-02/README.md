@@ -14,9 +14,9 @@ Define learner and faculty permissions; enforce server-side.
 
 ## Coding exercises
 
-1. Implement define learner and faculty permissions using a minimal fixture.
-2. Add enforce server-side.
-3. Implement an explicit guard or fallback for missing input/content.
+1. Define learner and faculty permissions using a minimal fixture.
+2. Enforce them server-side.
+3. Add an explicit guard or fallback for missing input/content.
 
 ## Expected output
 
