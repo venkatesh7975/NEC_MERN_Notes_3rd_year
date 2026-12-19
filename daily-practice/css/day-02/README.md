@@ -14,7 +14,7 @@ Build wrapping Flexbox cards with equal visual spacing and flexible widths.
 
 ## Coding exercises
 
-1. Implement build wrapping flexbox cards with equal visual spacing and flexible widths using a minimal fixture.
+1. Build wrapping flexbox cards with equal visual spacing and flexible widths using a minimal fixture.
 2. Add a second contrasting input and a labeled result.
 3. Implement an explicit guard or fallback for missing input/content.
 
